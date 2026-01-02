@@ -1,0 +1,2 @@
+# No dependencies! Pure Node.js power.
+# (Because adding dependencies for this would be like using a chainsaw to trim your nails)
